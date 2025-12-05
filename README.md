@@ -1,50 +1,81 @@
-# Welcome to your Expo app 👋
+# Barefoot Arthemis - Pet Shopping App 🐾
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A complete e-commerce mobile application for pet supplies built with React Native, Expo, and Firebase.
 
-## Get started
+## 🌟 Features
 
-1. Install dependencies
+### Customer Features
+- **User Authentication**: Login/Register with Firebase Auth
+- **Product Browsing**: Browse products by category (Foods, Toys, Accessories, Clothes)
+- **Shopping Cart**: Full cart management with add, remove, and quantity updates
+- **Checkout**: Place orders with delivery information
+- **User Profile**: View profile and logout
+- **Toast Notifications**: Beautiful feedback throughout the app
+- **Loading States**: Skeleton screens and pull-to-refresh
+- **Stock Management**: See stock availability and low stock warnings
 
-   ```bash
-   npm install
-   ```
+### Admin Features
+- **Admin Dashboard**: Secure admin login (default: admin/admin123)
+- **Product Management**: Add, edit, delete products with stock tracking
+- **Category-Specific Add**: Quick add buttons for each category
+- **Order Management**: View and update order status
 
-2. Start the app
+## 🛠️ Tech Stack
 
-   ```bash
-   npx expo start
-   ```
+- React Native + Expo (~54.0.27)
+- TypeScript
+- Firebase (Firestore + Authentication)
+- expo-router (File-based routing)
+- Context API (State management)
+- react-native-toast-message
 
-In the output, you'll find options to open the app in a
+## 📦 Installation
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+### Prerequisites
+- Node.js (v14 or higher)
+- Expo Go app on your mobile device
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+### Setup Steps
 
-## Get a fresh project
-
-When you're ready, run:
-
+1. **Clone the repository**
 ```bash
-npm run reset-project
+git clone <your-repo-url>
+cd barefoot-arthemis
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+2. **Install dependencies**
+```bash
+npm install
+```
 
-## Learn more
+3. **Configure Firebase**
+   - Create a Firebase project at https://console.firebase.google.com
+   - Enable Authentication (Email/Password)
+   - Enable Firestore Database
+   - Update `firebase.js` with your Firebase config
 
-To learn more about developing your project with Expo, look at the following resources:
+4. **Update Firestore Security Rules** (See FIREBASE_PERMISSIONS_FIX.md)
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+5. **Start the app**
+```bash
+npx expo start
+```
 
-## Join the community
+## 🔐 Admin Access
 
-Join our community of developers creating universal apps.
+- Login screen → "Admin Login" button
+- Default credentials: `admin` / `admin123`
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 📖 Documentation
+
+- `FIREBASE_PERMISSIONS_FIX.md` - Firebase setup guide
+- `TESTING_GUIDE.md` - Testing instructions
+- `TROUBLESHOOTING.md` - Common issues
+
+## 🎨 Theme
+
+Primary Color: Orange (#FF8C42)
+
+---
+
+Built with ❤️ for pet lovers
